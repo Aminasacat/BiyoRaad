@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+*.log
+media/
+staticfiles/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

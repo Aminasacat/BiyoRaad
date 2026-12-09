@@ -1,0 +1,1 @@
+{% if messages %}<div class="container-xl pt-3" role="status">{% for message in messages %}<div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} py-2">{{ message }}</div>{% endfor %}</div>{% endif %}
